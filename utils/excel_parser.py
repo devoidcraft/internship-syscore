@@ -45,45 +45,51 @@ def process_file(file_path: str, target_heading: str) -> list:
 
     points_col = next((c for c in df.columns if "Point" in c), None)
 
-    # 1. Clean up the Part IDs and replace empty ones with None
     df["Clean_Part"] = df["Part"].apply(clean_part_name)
-
-    # 2. Fix Issue 2 & 6: Forward-fill the Clean_Part and Status down the rows.
-    # This attaches the correct Part ID to the merged rows below it so data isn't lost.
     df["Clean_Part"] = df["Clean_Part"].ffill()
     df["Status"] = df["Status"].ffill()
     if points_col:
         df[points_col] = df[points_col].ffill()
 
-    # Drop any rows that STILL don't have a valid Part ID (e.g., junk rows above the table)
     df = df.dropna(subset=["Clean_Part"])
 
-    results = []
+    # We create two separate lists to organize the final JSON output
+    standard_results = []
+    error_results = []
 
-    # 3. Group by the Clean_Part ID to combine multi-row comments
     for part_id, group_df in df.groupby("Clean_Part", sort=False):
-        # Combine all Review Comment cells for this specific part into one block of text
         raw_comments_list = [
             str(x)
             for x in group_df["Review Comment"]
             if pd.notna(x) and str(x).strip() != "nan"
         ]
-        combined_comment = "\n".join(raw_comments_list)
+        combined_comment = "\n".join(raw_comments_list).strip()
 
-        # Extract the specific phase comment from the newly combined block
         extracted_comment = extract_comment(combined_comment, target_heading)
 
-        # Grab the status and points from the first row of the group
         status = str(group_df["Status"].iloc[0]).strip()
         points = str(group_df[points_col].iloc[0]).strip() if points_col else "0"
         if points == "nan":
             points = "0"
 
-        results.append({
+        base_data = {
             "part": part_id,
             "points": points,
             "status": status,
-            "review_comment": extracted_comment,
-        })
+        }
 
-    return results
+        # LOGIC CHECK: Did the Excel cell have text, but we extracted nothing?
+        # This means the human typed the heading wrong.
+        if combined_comment and not extracted_comment:
+            # Save the raw messy text so data isn't lost
+            base_data["review_comment"] = combined_comment
+            # Add the exact error flag requested
+            base_data["error_note"] = "this header of data feels wrong"
+            error_results.append(base_data)
+        else:
+            # It worked perfectly (or the cell was genuinely empty)
+            base_data["review_comment"] = extracted_comment
+            standard_results.append(base_data)
+
+    # Combine lists: Standard parts go at the top, human-error parts go at the bottom
+    return standard_results + error_results

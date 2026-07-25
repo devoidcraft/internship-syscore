@@ -1,0 +1,1705 @@
+[
+    {
+        "part": "A01.1",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided. See Appendix A for the performance testing data for this part. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While testing results have been provided, it appears the raw data values for PM2.5 and PM10 have been averaged instead of taking the median as required by the Performance Verification Guidebook. Provide revised calculations using the median of the raw data, excluding acclimation time, per the Performance Verification Guidebook."
+    },
+    {
+        "part": "A01.2",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided. See Appendix A for the performance testing data for this part. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While AAP 00093 has been applied, it is unclear if the Performance Testing Agent has provided evidence advocating that each laboratory seek ILAC Accreditation for each individual contaminant. Provide evidence (e.g. email or letter of request between the team and the laboratory), annotated in English, that demonstrates advocacy for ILAC accreditation.\n\nNote the following.\nI. For future projects, ensure relevant testing results have been translated into English."
+    },
+    {
+        "part": "A01.3",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided. See Appendix A for the performance testing data for this part. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While testing results have been provided, It is unclear if the median of the raw results for carbon monoxide and ozone have been included as the calculations have not been provided. Provide revised documentation that includes the calculations indicating the median of the raw data has been provided, excluding the acclimation time, per the Performance Verification Guidebook.\n\nNote the following.\nI. For future projects, ensure the lower reporting limit of the carbon monoxide sensor is included in the equipment specifications."
+    },
+    {
+        "part": "A02.2",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "A05.1",
+        "points": "2",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided. See Appendix A for the performance testing data for this part. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While testing results have been provided, it appears the raw data values for PM2.5 and PM10 have been averaged instead of taking the median as required by the Performance Verification Guidebook. Provide revised calculations using the median of the raw data, excluding acclimation time, per the Performance Verification Guidebook. Alternatively, provide a narrative from the project team that they wish to withdraw this part."
+    },
+    {
+        "part": "A05.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided. See Appendix A for the performance testing data for this part. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While AAP 00093 has been applied, it is unclear if the Performance Testing Agent has provided evidence advocating that each laboratory seek ILAC Accreditation for each individual contaminant. Provide evidence (e.g. email or letter of request between the team and the laboratory), annotated in English, that demonstrates advocacy for ILAC accreditation.\n\nNote the following.\nI. For future projects, ensure relevant testing results have been translated into English."
+    },
+    {
+        "part": "A09.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "A10.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "A12.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "W01.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance. See Appendix A for the performance testing data for this part."
+    },
+    {
+        "part": "W01.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance. See Appendix A for the performance testing data for this part."
+    },
+    {
+        "part": "W01.3",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance"
+    },
+    {
+        "part": "W02.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance. See Appendix A for the performance testing data for this part."
+    },
+    {
+        "part": "W02.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance. See Appendix A for the performance testing data for this part."
+    },
+    {
+        "part": "W02.3",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided. See Appendix A for the performance testing data for this part. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While AAP 00093 has been applied, it is unclear if the Performance Testing Agent has provided evidence advocating that each laboratory seek ILAC Accreditation for each individual contaminant. Provide evidence (e.g. email or letter of request between the team and the laboratory), annotated in English, that demonstrates advocacy for ILAC accreditation."
+    },
+    {
+        "part": "W02.4",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided. See Appendix A for the performance testing data for this part. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While AAP 00093 has been applied, it is unclear if the Performance Testing Agent has provided evidence advocating that each laboratory seek ILAC Accreditation for each individual contaminant. Provide evidence (e.g. email or letter of request between the team and the laboratory), annotated in English, that demonstrates advocacy for ILAC accreditation."
+    },
+    {
+        "part": "W02.5",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance. See Appendix A for the performance testing data for this part."
+    },
+    {
+        "part": "W02.6",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance. See Appendix A for the performance testing data for this part."
+    },
+    {
+        "part": "W02.7",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance"
+    },
+    {
+        "part": "W04.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance. See Appendix A for the performance testing data for this part."
+    },
+    {
+        "part": "W05.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "W05.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "W08.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While photographs of hand soap have been provided, compliance cannot be confirmed as the ingredients in the embedded photographs are blurry. Provide high quality photographs clearly showing the soap ingredients to confirm compliance with the fragrance-free requirements of this part."
+    },
+    {
+        "part": "W09.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": ""
+    },
+    {
+        "part": "N01.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "N02.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "N02.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "N02.3",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "N04.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "N10.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While photographs have been provided, it is unclear if reusable spoons, forks, and knives are provided as the photographs provided do not clearly show these requirements. Provide additional photographs to demonstrate compliance with the requirements for section 1.f. Alternatively, provide a narrative from the project team that they wish to withdraw this part."
+    },
+    {
+        "part": "N14.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": ""
+    },
+    {
+        "part": "L02.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance. See Appendix A for the performance testing data for this part."
+    },
+    {
+        "part": "V02.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "V02.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "V02.3",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "V02.4",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "V03.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "V03.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "V04.1",
+        "points": "2",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "T01.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance. See Appendix A for the performance testing data for this part."
+    },
+    {
+        "part": "T02.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance. See Appendix A for the performance testing data for this part."
+    },
+    {
+        "part": "T07.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance. See Appendix A for the performance testing data for this part."
+    },
+    {
+        "part": "T08.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": ""
+    },
+    {
+        "part": "T09.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": ""
+    },
+    {
+        "part": "T09.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": ""
+    },
+    {
+        "part": "T09.3",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": ""
+    },
+    {
+        "part": "S02.1",
+        "points": "2",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance. See Appendix A for the performance testing data for this part."
+    },
+    {
+        "part": "S04.1",
+        "points": "1",
+        "status": "Withdrawn",
+        "review_comment": "This part has been withdrawn."
+    },
+    {
+        "part": "S07.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": ""
+    },
+    {
+        "part": "S07.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": ""
+    },
+    {
+        "part": "X04.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "C01.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "C15.2",
+        "points": "2",
+        "status": "Achieved",
+        "review_comment": "The on-site assessment results have been provided and confirm compliance."
+    },
+    {
+        "part": "C17.1",
+        "points": "2",
+        "status": "Not Attempted",
+        "review_comment": ""
+    },
+    {
+        "part": "A01.4",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A01.5",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided. \n\nNote the following.\nI. Ensure that air testing records will be provided through WELL Online annually.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A02.1",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A03.1",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A03.2",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A04.1",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A05.3",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A06.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A06.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A06.3",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A06.4",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A07.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A07.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A07.3",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A08.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A08.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A11.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A13.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A14.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "A14.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided. \n\nNote the following.\nI. Ensure that maintenance and/or replacement records for the ultraviolet device will be provided through WELL Online annually.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "W03.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "W06.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "W07.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "W07.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "W07.3",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "W08.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N01.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N03.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N03.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N03.3",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N04.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N05.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N06.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N07.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N08.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N08.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N09.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N09.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N11.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N12.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N12.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "N13.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "L01.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "L01.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "FINAL DOCUMENTATION REVIEW:\nAdditional documentation has been provided.\n\nPRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While educational materials have been provided, it is unclear which second requirement has been met. Provide a revised narrative to demonstrate compliance with the requirements for Part 2a or 2b.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "L03.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "L04.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "L04.2",
+        "points": "2",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "L05.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "L05.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "L05.3",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "L06.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "L07.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "L07.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "L08.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "L08.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V01.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has no required documentation. \n\nNote the following.\nI. This feature is dependent on achieving at least one point under Feature V03: Movement Network and Circulation, Feature V04: Active Commuter and Occupant Support, Feature V05: Site Planning and Selection, Feature V08: Physical Activity Spaces and Equipment, or Feature V09: Exterior Active Design.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V02.5",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V03.3",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V04.2",
+        "points": "2",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V05.1",
+        "points": "2",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V05.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided. \n\nNote the following.\nI. Due to point limits for this feature, only one point may be earned for this part. If both parts are achieved, only one point will be reflected at the Performance Review phase for this part.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V05.3",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V05.4",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V06.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V06.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V07.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V08.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V08.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V08.3",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "FINAL DOCUMENTATION REVIEW:\nThis part was submitted for initial review during the Final Documentation Review. Documentation has been provided.\n\nPRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V09.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V09.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V10.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V10.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V10.3",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V11.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V11.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "V12.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "T01.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided. \n\nNote the following.\nI. Ensure thermal parameters are monitored at intervals no less than twice a year (once in winter and once in summer season), and results are annually submitted through WELL Online.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "T02.2",
+        "points": "1",
+        "status": "Withdrawn",
+        "review_comment": "FINAL DOCUMENTATION REVIEW:\nThis part has been withdrawn.\n\nPRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While a sample survey has been provided, it is unclear if a survey was conducted once six months had passed after the occupants moved into the space. Provide the survey results and satisfaction calculation to demonstrate compliance with the requirements for Parts 2b and 2d.\n\nNote the following.\nI. Ensure the survey will be administered at least twice a year; including once in June, July, or August and once in December, January, or February.\nII. Due to point limits for this feature, only two points may be earned for this part. If all parts are achieved, only two points will be reflected at the Performance Review phase for this part.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "T03.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "T03.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "T04.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "T04.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "T05.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "T05.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "T06.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "S01.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "FINAL DOCUMENTATION REVIEW:\nAdditional documentation has been provided.\n\nPRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While a narrative has been provided, it appears to addressed non-leased spaces. Provide a project-specific narrative addressing the requirements for this part.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "S01.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "FINAL DOCUMENTATION REVIEW:\nAdditional documentation has been provided.\n\nPRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While a narrative has been provided, it appears to addressed non-leased spaces. Provide a project-specific narrative addressing the requirements for this part.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "S01.3",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "FINAL DOCUMENTATION REVIEW:\nAdditional documentation has been provided.\n\nPRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While a narrative has been provided, it appears to addressed non-leased spaces. Provide a project-specific narrative addressing the requirements for this part.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "S03.1",
+        "points": "2",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "S03.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "S04.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "FINAL DOCUMENTATION REVIEW:\nAdditional documentation has been provided.\n\nPRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has not been provided. To demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. The project checklist indicates that this part has been attempted, but design specifications have not been provided. Confirm whether the project team intends to pursue this part. Additionally, provide design specifications to demonstrate compliance with the requirements for this part.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "S04.3",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "S05.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "S06.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "S06.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X01.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X01.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X01.3",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X02.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X02.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X02.3",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X03.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X03.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X05.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X06.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X07.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "FINAL DOCUMENTATION REVIEW:\nAdditional documentation has been provided.\n\nPRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While an operations schedule template has been provided, a pest management plan is also required. Provide a project-specific pest management plan describing how each section has been met to demonstrate compliance with the requirements of this part.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X08.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X09.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X09.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X10.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X10.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X10.3",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X11.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X11.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X12.1",
+        "points": "2",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X12.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X13.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X14.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X15.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "X15.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M01.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M01.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M02.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M03.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M03.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M03.3",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M03.4",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M04.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M04.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M05.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M05.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M06.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M07.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M07.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M08.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M09.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M10.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M10.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M11.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M11.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M12.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M13.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M13.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M14.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M14.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "M15.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C01.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C02.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C02.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C02.3",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C02.4",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C03.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "FINAL DOCUMENTATION REVIEW:\nAdditional documentation has been provided.\n\nPRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While a sample survey has been provided, it is unclear if the survey content utilized one of the pre-approved IWBI third-party surveys. Provide a narrative indicating which third-party survey provider was utilized to demonstrate compliance with the requirements for Option 1. Alternatively, select Option 2 and resubmit this part.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C03.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided. \n\nNote the following. \nI. Ensure that the survey results are submitted through WELL Online annually.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C04.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C04.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C04.3",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C04.4",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C05.1",
+        "points": "2",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C05.2",
+        "points": "2",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C06.1",
+        "points": "2",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C06.2",
+        "points": "2",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C07.1",
+        "points": "2",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C07.2",
+        "points": "2",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C08.1",
+        "points": "2",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C08.2",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C09.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C09.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C09.3",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C10.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C10.2",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C10.3",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C10.4",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C11.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C12.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C13.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C13.2",
+        "points": "2",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C14.1",
+        "points": "2",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C14.2",
+        "points": "2",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C14.3",
+        "points": "2",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C15.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "FINAL DOCUMENTATION REVIEW:\nAdditional documentation has been provided.\n\nPRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While a policy has been provided, a project-specific emergency management plan is required to confirm compliance. Provide a project-specific emergency management plan describing how each section has been met to demonstrate compliance with the requirements of this part.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C16.1",
+        "points": "2",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C18.1",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C18.2",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C18.3",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C19.1",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C19.2",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "C20.1",
+        "points": "0",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "I01.1",
+        "points": "0",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.\n\nPRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided indicating more than twelve points are anticipated for the Mind Concept category. A published Alternative Adherence Path (AAP-00010) has been applied. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. This part is dependent on achieving more than twelve points in the Mind Concept category. Refer to the comments within the Mind Concept category and resubmit this part. \n2. This part remains pending completion of the on-site assessment, as scoring is subject to change until the issuance of the Final WELL Report.\n\nPRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided indicating more than twelve points are anticipated for the Community Concept category. A published Alternative Adherence Path (AAP-00010) has been applied. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. This part is dependent on achieving more than twelve points in the Community Concept category. Refer to the comments within the Community Concept category and resubmit this part. \n2. This part remains pending completion of the on-site assessment, as scoring is subject to change until the issuance of the Final WELL Report.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "I02.1",
+        "points": "1",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "I03.1",
+        "points": "1",
+        "status": "Not Achieved",
+        "review_comment": "FINAL DOCUMENTATION REVIEW:\nAdditional documentation has not been provided. \n\nIn the event of an appeal, the following outstanding items must be addressed.\n1. Address the Comments to be Addressed within the Preliminary Documentation Review comments.\n\nPRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided. However, to demonstrate compliance, the following must be addressed.\n\nCOMMENTS TO BE ADDRESSED\n1. While documentation has been provided, it is unclear if all of the part requirements have been addressed. Provide a revised narrative, highlighting and translating relevant sections into English, to demonstrate compliance with the requirements of this part.\n2. While a narrative has been provided, it is unclear what the additional two WELL educational components have been implemented. Provide a narrative to demonstrate compliance with the requirements for Part 1b.\n\nNote the following. \nI. Ensure that tour schedules and attendee lists will be provided through WELL Online annually.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "I04.1",
+        "points": "1",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "I05.1",
+        "points": "5",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "I06.1",
+        "points": "5",
+        "status": "Achieved",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nDocumentation has been provided.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "I06.2",
+        "points": "5",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "I06.3",
+        "points": "5",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    },
+    {
+        "part": "I06.4",
+        "points": "5",
+        "status": "Not Attempted",
+        "review_comment": "PRELIMINARY DOCUMENTATION REVIEW:\nThis part has not been attempted.",
+        "error_note": "this header of data feels wrong"
+    }
+]
