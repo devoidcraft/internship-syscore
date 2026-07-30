@@ -4,6 +4,15 @@ import zipfile
 import re
 from utils.excel_parser import process_file
 
+# --- DATABASE ID MAPPING ---
+# Paste the correct database IDs here mapped to the WELL Project Numbers.
+# The script will automatically inject these into the final JSON.
+PROJECT_DB_ID_MAPPING = {
+    # Example format -> project_number: database_id
+    # 2202025160: 9999,
+    # 2202025417: 8888,
+}
+
 
 def get_target_heading(filename: str) -> str:
     """Dynamically sets the target extraction heading based on the report filename."""
@@ -20,7 +29,7 @@ def get_target_heading(filename: str) -> str:
         return "FINAL PRECERTIFICATION REVIEW:"
     elif "prelim" in name_lower and "precert" in name_lower:
         return "PRELIMINARY PRECERTIFICATION REVIEW:"
-    return "FINAL PERFORMANCE REVIEW:"  # Default fallback
+    return "FINAL PERFORMANCE REVIEW:"
 
 
 def main():
@@ -42,9 +51,7 @@ def main():
         if filename.endswith(".xlsx") and not filename.startswith("~"):
             file_path = os.path.join(input_dir, filename)
 
-            # Dynamically identify the review phase required for extraction
             target_heading = get_target_heading(filename)
-
             gen_obs, extracted_data = process_file(file_path, target_heading)
 
             if extracted_data:
@@ -53,9 +60,12 @@ def main():
                 id_match = re.search(r"^(\d+)", filename)
                 project_number = int(id_match.group(1)) if id_match else None
 
+                # Fetch the actual database ID from the mapping dictionary at the top
+                db_id = PROJECT_DB_ID_MAPPING.get(project_number, None)
+
                 structured_payload = {
                     "project_review": {
-                        "id": None,  # Requires DB mapping post-import
+                        "id": db_id,
                         "project_number": project_number,
                         "general_observation": gen_obs,
                     },

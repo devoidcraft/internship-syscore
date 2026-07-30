@@ -60,42 +60,81 @@ def process_file(file_path: str, target_heading: str):
     results = []
 
     for part_id, group_df in df.groupby("Clean_Part", sort=False):
-        # Deduplication: Calculate a completeness score to prioritize the row with filled data
-        group_df = group_df.copy()
-        group_df["score"] = (
-            group_df["Status"].notna().astype(int)
-            + (group_df[points_col].notna().astype(int) if points_col else 0)
-            + group_df["Review Comment"].notna().astype(int)
-        )
+        matching_rows = []
 
-        best_row = group_df.sort_values("score", ascending=False).iloc[0]
+        # 1. Check each sub-row individually for a matching phase comment
+        for idx, row in group_df.iterrows():
+            raw_comment = str(row.get("Review Comment", ""))
+            if pd.isna(row.get("Review Comment")) or raw_comment.strip() == "nan":
+                raw_comment = ""
 
-        raw_comments_list = [
-            str(x)
-            for x in group_df["Review Comment"]
-            if pd.notna(x) and str(x).strip() != "nan"
-        ]
-        combined_comment = "\n".join(raw_comments_list).strip()
+            extracted = extract_comment(raw_comment, target_heading)
+            if extracted:
+                matching_rows.append((row, extracted))
 
-        extracted_comment = extract_comment(combined_comment, target_heading)
+        # 2. If matching sub-rows are found, combine their specific data
+        if matching_rows:
+            combined_comments = []
+            total_points = 0.0
+            best_status = None
+            max_pts_for_status = -1.0
 
-        # Status parsing: Assign null if blank
-        status_val = best_row["Status"]
-        status = (
-            str(status_val).strip()
-            if pd.notna(status_val) and str(status_val).strip() != "nan"
-            else None
-        )
+            for r, ext_comm in matching_rows:
+                combined_comments.append(ext_comm)
 
-        # Points parsing: Retain floats, default blanks to 0
-        raw_points = (
-            str(best_row[points_col]).strip()
-            if points_col and pd.notna(best_row[points_col])
-            else ""
-        )
-        if not raw_points or raw_points == "nan":
-            points = 0
+                raw_points = (
+                    str(r.get(points_col, "")).strip()
+                    if points_col and pd.notna(r.get(points_col))
+                    else ""
+                )
+                try:
+                    pts = float(raw_points)
+                except ValueError:
+                    pts = 0.0
+
+                total_points += pts
+
+                # Take the status from the sub-row that contributed the highest points
+                if pts >= max_pts_for_status:
+                    max_pts_for_status = pts
+                    status_val = r.get("Status", "")
+                    if pd.notna(status_val) and str(status_val).strip() not in (
+                        "nan",
+                        "",
+                    ):
+                        best_status = str(status_val).strip()
+
+            if total_points.is_integer():
+                total_points = int(total_points)
+
+            results.append({
+                "part_id": part_id,
+                "points": total_points,
+                "status": best_status,
+                "review_comment": "\n\n".join(combined_comments),
+            })
+
+        # 3. Fallback for parts with no matching comments (e.g., Not Attempted, Withdrawn entirely)
         else:
+            group_df = group_df.copy()
+            group_df["score"] = group_df["Status"].notna().astype(int) + (
+                group_df[points_col].notna().astype(int) if points_col else 0
+            )
+
+            best_row = group_df.sort_values("score", ascending=False).iloc[0]
+
+            status_val = best_row.get("Status", "")
+            status = (
+                str(status_val).strip()
+                if pd.notna(status_val) and str(status_val).strip() not in ("nan", "")
+                else None
+            )
+
+            raw_points = (
+                str(best_row.get(points_col, "")).strip()
+                if points_col and pd.notna(best_row.get(points_col))
+                else ""
+            )
             try:
                 points = float(raw_points)
                 if points.is_integer():
@@ -103,13 +142,11 @@ def process_file(file_path: str, target_heading: str):
             except ValueError:
                 points = 0
 
-        base_data = {
-            "part_id": part_id,
-            "points": points,
-            "status": status,
-            "review_comment": extracted_comment if extracted_comment else "",
-        }
-
-        results.append(base_data)
+            results.append({
+                "part_id": part_id,
+                "points": points,
+                "status": status,
+                "review_comment": "",
+            })
 
     return gen_obs, results
