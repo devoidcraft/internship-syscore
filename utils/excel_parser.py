@@ -72,16 +72,12 @@ def process_file(file_path: str, target_heading: str):
             if extracted:
                 matching_rows.append((row, extracted))
 
-        # 2. If matching sub-rows are found, combine their specific data
+        # 2. If matching sub-rows are found, pick the single BEST sub-row to avoid mixing data
         if matching_rows:
-            combined_comments = []
-            total_points = 0.0
-            best_status = None
-            max_pts_for_status = -1.0
+            best_match = None
+            max_score = -1.0
 
             for r, ext_comm in matching_rows:
-                combined_comments.append(ext_comm)
-
                 raw_points = (
                     str(r.get(points_col, "")).strip()
                     if points_col and pd.notna(r.get(points_col))
@@ -92,27 +88,31 @@ def process_file(file_path: str, target_heading: str):
                 except ValueError:
                     pts = 0.0
 
-                total_points += pts
+                status_val = r.get("Status", "")
+                has_status = (
+                    1
+                    if pd.notna(status_val)
+                    and str(status_val).strip() not in ("nan", "")
+                    else 0
+                )
 
-                # Take the status from the sub-row that contributed the highest points
-                if pts >= max_pts_for_status:
-                    max_pts_for_status = pts
-                    status_val = r.get("Status", "")
-                    if pd.notna(status_val) and str(status_val).strip() not in (
-                        "nan",
-                        "",
-                    ):
-                        best_status = str(status_val).strip()
+                # Weight points highly, but also give credit for having a status
+                score = (pts * 10) + has_status
 
-            if total_points.is_integer():
-                total_points = int(total_points)
+                if score > max_score:
+                    max_score = score
+                    status_str = str(status_val).strip() if has_status else None
+                    final_pts = int(pts) if pts.is_integer() else pts
 
-            results.append({
-                "part_id": part_id,
-                "points": total_points,
-                "status": best_status,
-                "review_comment": "\n\n".join(combined_comments),
-            })
+                    best_match = {
+                        "part_id": part_id,
+                        "points": final_pts,
+                        "status": status_str,
+                        "review_comment": ext_comm,
+                    }
+
+            if best_match:
+                results.append(best_match)
 
         # 3. Fallback for parts with no matching comments (e.g., Not Attempted, Withdrawn entirely)
         else:

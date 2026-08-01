@@ -5,12 +5,15 @@ import re
 from utils.excel_parser import process_file
 
 # --- DATABASE ID MAPPING ---
-# Paste the correct database IDs here mapped to the WELL Project Numbers.
-# The script will automatically inject these into the final JSON.
+# ACTION REQUIRED: You must populate this dictionary using "Option A (Nova UI)"
+# or "Option B (SQL)" to get the true `project_reviews.id`.
 PROJECT_DB_ID_MAPPING = {
-    # Example format -> project_number: database_id
-    # 2202025160: 9999,
-    # 2202025417: 8888,
+    # Replace these dummy IDs (12345) with the real database IDs you look up:
+    2202025160: 12345,  # Pohlad
+    2202025367: 12345,  # Shenzhen
+    2202025410: 12345,  # Accenture
+    2202025417: 12345,  # U-Center
+    2202025447: 12345,  # St Michel
 }
 
 
